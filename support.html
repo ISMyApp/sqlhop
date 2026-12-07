@@ -1,30 +1,69 @@
-<!DOCTYPE html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Support · SQLHop</title><link rel="stylesheet" href="style.css"></head>
-<body><main>
-<header><img src="icon.png" alt=""><a href="index.html">SQLHop</a></header>
-<h1>Support</h1>
-<p>Need help or found a bug? Email <a href="mailto:SUPPORT-EMAIL">SUPPORT-EMAIL</a>. Please include your device, OS version and app version (Settings → About). <strong>Never send passwords or private keys.</strong></p>
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Support · SQLHop</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <main>
+      <header>
+        <img src="icon.png" alt="" /><a href="index.html">SQLHop</a>
+      </header>
+      <h1>Support</h1>
+      <p>
+        Need help or found a bug? Email
+        <a href="mailto:SUPPORT-EMAIL">SUPPORT-EMAIL</a>. Please include your
+        device, OS version and app version (Settings → About).
+        <strong>Never send passwords or private keys.</strong>
+      </p>
 
-<h2>Common questions</h2>
-<h3>Which servers are supported?</h3>
-<p>MySQL 8 (tested with 8.4), directly over TLS or through an SSH tunnel with one or more jump servers.</p>
+      <h2>Common questions</h2>
+      <h3>Which servers are supported?</h3>
+      <p>
+        MySQL 8 (tested with 8.4), directly over TLS or through an SSH tunnel
+        with one or more jump servers.
+      </p>
 
-<h3>Which SSH keys can I use?</h3>
-<p>OpenSSH keys (<code>BEGIN OPENSSH PRIVATE KEY</code>, any type), and legacy PEM RSA and EC keys, encrypted or not. PuTTY <code>.ppk</code> keys must be converted first: <code>puttygen key.ppk -O private-openssh -o id_rsa</code>.</p>
+      <h3>Which SSH keys can I use?</h3>
+      <p>
+        OpenSSH keys (<code>BEGIN OPENSSH PRIVATE KEY</code>, any type), and
+        legacy PEM RSA and EC keys, encrypted or not. PuTTY
+        <code>.ppk</code> keys must be converted first:
+        <code>puttygen key.ppk -O private-openssh -o id_rsa</code>.
+      </p>
 
-<h3>How do I load a key file on Mac?</h3>
-<p>Tap <em>Load key file…</em>. Finder opens in <code>~/.ssh</code>; press ⌘⇧. to show hidden files. The key's contents are stored in your Keychain, not the file path.</p>
+      <h3>How do I load a key file on Mac?</h3>
+      <p>
+        Tap <em>Load key file…</em>. Finder opens in <code>~/.ssh</code>; press
+        ⌘⇧. to show hidden files. The key's contents are stored in your
+        Keychain, not the file path.
+      </p>
 
-<h3>The app says a host key has changed</h3>
-<p>The server's SSH identity no longer matches the one you trusted earlier. This can happen after a server is rebuilt, or it can be a sign of an attack. Check with your server admin before trusting the new key.</p>
+      <h3>The app says a host key has changed</h3>
+      <p>
+        The server's SSH identity no longer matches the one you trusted earlier.
+        This can happen after a server is rebuilt, or it can be a sign of an
+        attack. Check with your server admin before trusting the new key.
+      </p>
 
-<h3>How do I sync connections to my other devices?</h3>
-<p>Edit the connection and set <em>Keep on</em> to <em>iCloud</em>. The first time, you create a sync passphrase (at least 12 characters). On your other device, enter the same passphrase. The passphrase is never stored in iCloud and cannot be recovered, so keep it safe.</p>
+      <h3>How do I sync connections to my other devices?</h3>
+      <p>
+        Edit the connection and set <em>Keep on</em> to <em>iCloud</em>. The
+        first time, you create a sync passphrase (at least 12 characters). On
+        your other device, enter the same passphrase. The passphrase is never
+        stored in iCloud and cannot be recovered, so keep it safe.
+      </p>
 
-<h3>Why isn't the AI tab available?</h3>
-<p>It needs a device that supports Apple Intelligence, with Apple Intelligence turned on, on iOS 26, iPadOS 26 or macOS 26 or later.</p>
+      <h3>Why isn't the AI tab available?</h3>
+      <p>
+        It needs a device that supports Apple Intelligence, with Apple
+        Intelligence turned on, on iOS 26, iPadOS 26 or macOS 26 or later.
+      </p>
 
-<p><a href="privacy.html">Privacy Policy</a></p>
-<footer>© 2026 ISCiTy</footer>
-</main></body></html>
+      <p><a href="privacy.html">Privacy Policy</a></p>
+      <footer>© 2026</footer>
+    </main>
+  </body>
+</html>
